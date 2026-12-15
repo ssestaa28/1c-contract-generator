@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="53894db6-12ab-4e09-9fa6-b1bf2bd49ab1" extendedConfigurationObject="56201e1d-a975-4335-bdcc-d942524b5870">
+  <producedTypes>
+    <refType typeId="66f1e43d-8dba-4053-a026-1c08c0ff0f59" valueTypeId="ec1e8524-569f-455b-9147-dd123068de3c"/>
+    <listType typeId="cddbda86-1503-44e9-9b74-6ba76bbd3b9c" valueTypeId="a56fa451-7c2a-4d41-b489-f7a2797a1d6a"/>
+    <managerType typeId="b31680a1-bda7-467c-b568-d04b311bf0f1" valueTypeId="ca43e37e-916f-4f15-86a4-970d5f149a25"/>
+  </producedTypes>
+  <name>ВариантыОтраженияНеотфактурованныхПоставокНУ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="22365179-94f1-447f-a57f-aabf465cba08" extendedConfigurationObject="0c9cbae2-ba7f-4a57-a03f-111e4fff12cf">
+    <name>ОтражатьПриПоступлении</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="4e2209ca-3514-4663-96a0-08fee29fd47a" extendedConfigurationObject="cf9cb7a7-9e2a-4412-867f-2e8a22e3e293">
+    <name>ОтражатьПриФактуровке</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

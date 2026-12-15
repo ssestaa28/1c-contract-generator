@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f187d929-eec7-40f5-bb2c-23df9b30a0cd" extendedConfigurationObject="3404cb9a-92ea-42b9-9086-ad481dbc27d7">
+  <producedTypes>
+    <objectType typeId="26bc8201-728d-40cd-aa46-8c203ab23264" valueTypeId="1f234eaa-eabc-4b52-948b-ac3ecbd06af8"/>
+    <refType typeId="8b16d60b-1b8c-41de-9076-7a603509fa85" valueTypeId="919031d7-6d6b-45cc-b3a4-baf20466f4c2"/>
+    <selectionType typeId="949922ef-016b-4aaf-b4e2-7af841ff548a" valueTypeId="48898593-807b-45c2-ba8e-747a9678457f"/>
+    <listType typeId="16fe6609-8d3a-4689-a5a8-50c5c6482b1a" valueTypeId="7980bfd8-89d7-4b16-9661-7f1f097cb514"/>
+    <managerType typeId="73d49ded-e122-43e8-a5a9-a41f44699ed0" valueTypeId="bcba00b3-03de-4673-a218-5652925a566d"/>
+  </producedTypes>
+  <name>ДоговорыКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="75a454c2-1d48-4d8c-89ad-6c2444da55cd">
+    <name>ПР1_ВидДоговора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид договора</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>CatalogRef.ПР1_ВидыДоговоров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b233ffe3-ecfe-44fd-bfbd-d71b9bf43d2c">
+    <name>ПР1_ПоследнийФайлДоговора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Последний файл договора</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>CatalogRef.ДоговорыКонтрагентовПрисоединенныеФайлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="dacf5fb3-d9b1-4cf0-a83e-b3068fe94eb2" extendedConfigurationObject="40b52a5b-1845-4d3e-a33e-3888d0dec1ab">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

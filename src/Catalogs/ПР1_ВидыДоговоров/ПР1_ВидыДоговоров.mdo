@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63289d3f-74c6-40b4-bba3-e6953c61412c">
+  <producedTypes>
+    <objectType typeId="03adca03-de14-470c-82b1-0a9af0dfc357" valueTypeId="381c7680-162e-4802-82ae-81ee8abe38e4"/>
+    <refType typeId="e501429b-6edf-403d-92ae-6faba8511471" valueTypeId="1d09c050-3685-41f8-a3ed-a3914d5c54a4"/>
+    <selectionType typeId="0a790ee1-c071-4778-9542-3ed5edeb5aab" valueTypeId="887d96ad-6cd6-410b-b0bc-ab2a8e97ef1a"/>
+    <listType typeId="9e683254-3c6a-4241-901c-124891171b6c" valueTypeId="f03297ca-254f-4266-81fe-a5ef6b9a1adc"/>
+    <managerType typeId="55ec5656-b212-44b3-b439-551578965226" valueTypeId="d886b347-522c-45d4-a258-80b07a81a6c3"/>
+  </producedTypes>
+  <name>ПР1_ВидыДоговоров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды договоров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПР1_ВидыДоговоров.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ПР1_ВидыДоговоров.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Вид договора</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Виды договоров</value>
+  </listPresentation>
+  <attributes uuid="bca214ec-fdf7-42d2-89b5-2e7b0550c997">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.МакетыПечатныхФорм</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

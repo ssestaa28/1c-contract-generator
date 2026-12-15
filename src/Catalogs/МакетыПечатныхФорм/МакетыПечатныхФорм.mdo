@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f717cd8e-a0d8-4451-85dc-6974625db61c" extendedConfigurationObject="de258ab8-2d16-4c69-9490-5819b7ae3d08">
+  <producedTypes>
+    <objectType typeId="3ba3d9f7-ace9-4bd8-97ae-46d69380ea73" valueTypeId="2fc9d089-7147-4afe-af13-436c52a73a13"/>
+    <refType typeId="a2221cd7-514e-485c-8b28-1e8c9fffaa2e" valueTypeId="402d6ad1-529e-442e-b7b1-d9a5466226e1"/>
+    <selectionType typeId="e3b73f31-8adb-42a1-8d9a-1f75e1a108ea" valueTypeId="6075e758-0b81-4d67-af78-722d3bbac4be"/>
+    <listType typeId="3f94df73-fb53-458e-8f6e-199cc81f0b61" valueTypeId="7da2ade9-537a-4596-b26d-cb8adefa4506"/>
+    <managerType typeId="e2952b32-a70c-45da-922b-37ea3928b40c" valueTypeId="cd33ce2e-a5c5-4409-ad84-ebd13e8514c6"/>
+  </producedTypes>
+  <name>МакетыПечатныхФорм</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

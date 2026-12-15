@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="90a45918-a4d2-4c5c-93f4-eb1fe43c1e1f" extendedConfigurationObject="351b0c5b-74c3-4aaa-a93b-7246b941f797">
+  <producedTypes>
+    <refType typeId="1484311a-5860-4638-ab04-b2c6d8fe8e68" valueTypeId="f7b84392-4bb5-4fcc-bfd8-a0f4a5d6b6f3"/>
+    <listType typeId="0c5b79dc-8820-4183-9b5e-ff0decef3501" valueTypeId="bf49d4e0-5151-482a-8f97-be26e189ecde"/>
+    <managerType typeId="f322a0de-eabc-4a62-a7ea-70e8518ba8b5" valueTypeId="0a46f587-46be-4d30-8a17-74124e6b1d7d"/>
+  </producedTypes>
+  <name>ХозяйственныеОперации</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="9613518a-f514-4023-a13c-3508010ec4d4" extendedConfigurationObject="8880d304-daf7-4345-ad8d-c81bc5d994b7">
+    <name>РеализацияЧерезКомиссионера</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

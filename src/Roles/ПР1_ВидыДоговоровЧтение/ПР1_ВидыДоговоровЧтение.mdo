@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e696ba9-aca9-436e-bdb7-29fbfa6d1c28">
+  <name>ПР1_ВидыДоговоровЧтение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды договоров (чтение)</value>
+  </synonym>
+</mdclass:Role>

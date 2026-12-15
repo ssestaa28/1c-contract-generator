@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8c62aaac-2238-40db-ae16-4a1cc269dc6f">
+  <name>ПР1_ВидыДоговоровДобавлениеИзменение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды договоров (добавление и изменение)</value>
+  </synonym>
+</mdclass:Role>

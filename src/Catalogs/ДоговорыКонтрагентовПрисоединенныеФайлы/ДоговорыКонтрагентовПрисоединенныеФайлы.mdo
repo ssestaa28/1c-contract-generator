@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="36b4cb79-c1c9-4427-a8be-479d4238de4b" extendedConfigurationObject="bec27a5f-bed2-418e-915e-89f46d6a9819">
+  <producedTypes>
+    <objectType typeId="e75ad1c1-03f9-4f80-ab8f-f034ed17552e" valueTypeId="56d2ab77-da21-4928-a5af-7f2eb9ede3cd"/>
+    <refType typeId="74e9d863-17a5-4cb4-bfc4-dac0eb961e6a" valueTypeId="dd61c4ee-4af8-420d-b655-454f2a6ba191"/>
+    <selectionType typeId="bf704878-3faf-4445-8605-1ee87c6a2bfe" valueTypeId="b2ad9e4c-f914-4e25-a405-939b370f4eaf"/>
+    <listType typeId="142004d9-cb2e-40fa-9be3-b21c9c8ff6ba" valueTypeId="a4d4fff5-85f7-4fa1-a007-b2b31d5c7fb5"/>
+    <managerType typeId="1efd53cd-6531-4446-a538-1403bf3c1b6a" valueTypeId="374021b6-4f7e-440c-b229-369bed83b050"/>
+  </producedTypes>
+  <name>ДоговорыКонтрагентовПрисоединенныеФайлы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>
